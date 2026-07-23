@@ -18,6 +18,7 @@ The project has two parts:
 
 - PowerShell with the Az modules: `Install-Module Az.Accounts, Az.Network, Az.Resources`
 - Python 3.9+ (the start script creates a local `.venv` automatically)
+- git clone https://github.com/itoleck/AzAppGWVisualizer.git
 
 ## Quickstart
 
