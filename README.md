@@ -3,6 +3,9 @@
 Export an Azure Application Gateway (and its associated WAF policy) to a
 hierarchical JSON file and explore it as an interactive graph in the browser.
 
+<img width="2264" height="1492" alt="screen1" src="https://github.com/user-attachments/assets/b6b2ec85-e6c5-4bca-a646-db1bb06e8bf5" />
+
+
 The project has two parts:
 
 - **`Dump-AzAppGWInfo.ps1`** — a PowerShell function that reads a gateway with
