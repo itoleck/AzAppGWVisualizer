@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64">
+    <!-- Application Gateway (with WAF): the hub of the graph. Shield-shaped
+         body tinted per entity type; only {{RING}} follows the theme. -->
+    <defs>
+        <radialGradient id="body" cx="38%" cy="26%" r="88%">
+            <stop offset="0%" stop-color="{{LIGHT}}"/>
+            <stop offset="55%" stop-color="{{COLOR}}"/>
+            <stop offset="100%" stop-color="{{DARK}}"/>
+        </radialGradient>
+    </defs>
+    <path d="M32 4 L56 13 V30 C56 44 46 55 32 60 C18 55 8 44 8 30 V13 Z"
+          fill="url(#body)" stroke="{{RING}}" stroke-width="2.5" stroke-linejoin="round"/>
+    <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 42 V27 a12 12 0 0 1 24 0 V42"/>
+        <path d="M32 27 V50"/>
+        <path d="M24 42 l8 8 l8 -8"/>
+    </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="224" viewBox="0 0 128 112">
+    <!-- Node icon for StorageAccount: an Azure hexagon with a white binary
+         document (folded corner, "10 / 01"). Self-contained colors. -->
+    <path d="M4 56 L36 6 H92 L124 56 L92 106 H36 Z" fill="#2379bd"/>
+    <g fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M50 26 H72 L88 42 V78 A8 8 0 0 1 80 86 H50 A8 8 0 0 1 42 78 V34 A8 8 0 0 1 50 26 Z"/>
+        <path d="M72 26 V42 H88" stroke-width="6"/>
+    </g>
+    <g fill="#ffffff" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="26" text-anchor="middle">
+        <text x="61" y="55">10</text>
+        <text x="61" y="80">01</text>
+    </g>
+</svg>

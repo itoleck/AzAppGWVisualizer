@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 120 120">
+    <!-- Node icon for VirtualNetwork: two blue/cyan chevrons around three
+         green nodes (Azure virtual-network style). Self-contained colors. -->
+    <defs>
+        <radialGradient id="vnetGreen" cx="35%" cy="30%" r="80%">
+            <stop offset="0%" stop-color="#7cc94a"/>
+            <stop offset="100%" stop-color="#3f8a1f"/>
+        </radialGradient>
+    </defs>
+    <g fill="none" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M40 30 L10 60" stroke="#1e8ad4"/>
+        <path d="M10 60 L40 90" stroke="#45c7f4"/>
+        <path d="M80 30 L110 60" stroke="#1e8ad4"/>
+        <path d="M110 60 L80 90" stroke="#45c7f4"/>
+    </g>
+    <g fill="url(#vnetGreen)">
+        <circle cx="48" cy="60" r="8"/>
+        <circle cx="60" cy="60" r="8"/>
+        <circle cx="72" cy="60" r="8"/>
+    </g>
+</svg>

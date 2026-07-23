@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azure WAF &amp; Application Gateway Visualizer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}">
+</head>
+<body>
+    <header id="toolbar">
+        <span class="brand">Azure WAF &amp; Application Gateway Visualizer</span>
+        <label class="btn primary" for="file-input">Upload JSON</label>
+        <input type="file" id="file-input" accept=".json,application/json" hidden>
+        <select id="sample-select" title="Bundled files in the data folder"></select>
+        <button id="load-sample" class="btn" title="Load the selected bundled file">Load</button>
+        <input type="search" id="search" placeholder="Search nodes&hellip;" title="Highlight matching nodes; Enter selects the first match">
+        <span id="search-count" class="muted"></span>
+        <span class="spacer"></span>
+        <button id="fit" class="btn" title="Fit the whole graph in the view">Fit</button>
+        <button id="relayout" class="btn" title="Re-run the force layout">Re-layout</button>
+        <button id="physics" class="btn" title="Pause or resume the force layout">Pause physics</button>
+    </header>
+    <main>
+        <div id="viz">
+            <canvas id="graph"></canvas>
+            <div id="tooltip" hidden></div>
+            <div id="stats" class="overlay"></div>
+            <div id="hint" class="overlay">drag = pan &middot; wheel = zoom &middot; drag node = move &middot; click node = details</div>
+            <div id="toast" hidden></div>
+        </div>
+        <div id="panel-resizer" title="Drag to resize the panel"></div>
+        <aside id="panel">
+            <div id="panel-content"></div>
+        </aside>
+    </main>
+    <script>
+        window.APP_URLS = {
+            upload: "{{ url_for('upload') }}",
+            samples: "{{ url_for('samples') }}",
+            sample: "{{ url_for('sample', name='__NAME__') }}",
+            icons: "{{ url_for('static', filename='icons/') }}"
+        };
+    </script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64">
+    <!-- Node icon for external resources referenced by id only. The {{...}}
+         tokens are replaced at runtime with the entity type's palette color. -->
+    <defs>
+        <radialGradient id="body" cx="38%" cy="30%" r="85%">
+            <stop offset="0%" stop-color="{{LIGHT}}"/>
+            <stop offset="55%" stop-color="{{COLOR}}"/>
+            <stop offset="100%" stop-color="{{DARK}}"/>
+        </radialGradient>
+        <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+        </linearGradient>
+    </defs>
+    <path d="M32 3 L61 32 L32 61 L3 32 Z" fill="url(#body)" stroke="{{RING}}" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M32 7 L57 32 L32 57 L7 32 Z" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M32 7 L54 29 L10 29 Z" fill="url(#gloss)"/>
+</svg>
